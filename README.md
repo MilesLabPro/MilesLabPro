@@ -83,6 +83,7 @@
 - [ticketing](https://github.com/MilesLabPro/ticketing) — 基于JavaWeb的火车站售票系统（原作者：[diaomina/ticketing](https://github.com/diaomina/ticketing)，致谢）（已归档）
 - [v2ray-core](https://github.com/MilesLabPro/v2ray-core) — A platform for building proxies to bypass network restrictions.（原作者：[v2fly/v2ray-core](https://github.com/v2fly/v2ray-core)，致谢）（已归档）
 - [v2rayN](https://github.com/MilesLabPro/v2rayN)（原作者：[2dust/v2rayN](https://github.com/2dust/v2rayN)，致谢）（已归档）
+- [qinglong](https://github.com/MilesLabPro/qinglong) — 青龙定时任务管理面板 Fork 备份（原作 whyour，Apache-2.0，未安装）
 
 ---
 
